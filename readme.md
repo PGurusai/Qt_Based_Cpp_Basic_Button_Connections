@@ -1,0 +1,1 @@
+A basic GUI application developed using C++ and the Qt Framework to demonstrate button connections, signal-slot mechanisms, event-driven programming, and user interface interactions using Qt Creator.
